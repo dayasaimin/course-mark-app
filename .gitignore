@@ -1,0 +1,4 @@
+api/includes/db.php
+api/vendor/
+.env
+*.log
