@@ -1,0 +1,3 @@
+# Database requirements
+
+The API expects an existing MySQL database with these tables: users, course_list, student_list, student_course, assessment, mark, grade_appeal, advisor_note. See api/index.php for exact queried columns. Passwords in users must be PHP password_hash-compatible hashes. Marks in MySQL are percentages; the frontend converts to weighted marks. No live credentials, database dump or personal records are included. A fresh installation requires a compatible schema and synthetic seed data, which are not supplied in this release. Credit/semester demo defaults are handled by the frontend.
